@@ -1,0 +1,298 @@
+{
+ "v": 1,
+ "updated": "2026-12-05T20:52:43.000Z",
+ "probe": "GitHub Actions (Linux)",
+ "intervalMin": 5,
+ "targets": [
+  {
+   "id": "destindia",
+   "name": "Dest India",
+   "url": "https://www.destindia.com",
+   "status": "down",
+   "code": 530,
+   "latency": 43,
+   "checkedAt": "2026-12-05T20:52:43.000Z",
+   "since": "2026-11-28T21:18:20.000Z",
+   "checks24h": 4,
+   "uptime24h": 0,
+   "uptime7d": 37.5,
+   "p50": null,
+   "p95": null,
+   "spark": [
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": true,
+     "n": 1
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": true,
+     "n": 1
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": true,
+     "n": 1
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": true,
+     "n": 1
+    }
+   ],
+   "incidents": [
+    {
+     "start": "2026-11-30T22:19:49.000Z",
+     "end": "2026-12-05T20:52:43.000Z",
+     "code": 530,
+     "ongoing": true
+    }
+   ]
+  },
+  {
+   "id": "talentacquire",
+   "name": "TalentAcquire",
+   "url": "https://www.talentaccquire.com",
+   "status": "down",
+   "code": 0,
+   "latency": null,
+   "checkedAt": "2026-12-05T20:52:43.000Z",
+   "since": "2026-11-28T21:18:20.000Z",
+   "checks24h": 4,
+   "uptime24h": 75,
+   "uptime7d": 93.75,
+   "p50": 1674,
+   "p95": 2063,
+   "spark": [
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": 2063,
+     "down": false,
+     "n": 1
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": 1674,
+     "down": false,
+     "n": 1
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": 1206,
+     "down": false,
+     "n": 1
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": false,
+     "n": 0
+    },
+    {
+     "ms": null,
+     "down": true,
+     "n": 1
+    }
+   ],
+   "incidents": [
+    {
+     "start": "2026-12-05T20:52:43.000Z",
+     "end": "2026-12-05T20:52:43.000Z",
+     "code": 0,
+     "ongoing": true
+    }
+   ]
+  }
+ ]
+}
